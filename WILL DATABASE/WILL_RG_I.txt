@@ -214,7 +214,7 @@ $\boxed{\text{SPACETIME} \equiv \text{ENERGY}}$ $\Leftrightarrow$ $\boxed{\text{
 \end{tcolorbox}
 
 
-\begin{tcolorbox}[colback=gray!5, colframe=black!80!black, title=This document must be read \textbf{literally}.]
+\begin{tcolorbox}[colback=red!5, colframe=black!80!black, title=This document must be read \textbf{literally}.]
 \begin{itemize}
     \item All terms are defined within \textbf{Relational Logic:}
 \textit{Positions, velocities and other properties of objects are only meaningful relative to other objects. Space without objects is operationally undetectable and physically meaningless, the same way time is meaningless without events. Within relational logic space and time are systems of relations that exist between objects.}
@@ -2754,259 +2754,171 @@ $\boxed{\text{SPACETIME} \equiv \text{ENERGY}}$ $\Leftrightarrow$ $\boxed{\text{
 
 \section{Stage IV Consequences and Direct Applications}
 
-\subsection{Newton's Rotating Spheres Thought Experiment}
-\hypertarget{sec:Newtons_thought}{}\label{sec:Newtons_thought}
-
-\subsubsection*{Newton's Thought Experiment}
-Two globes are kept at a given distance from one another by a cord that connects them, and are revolved about their common centre of gravity. From the tension of the cord we discover the endeavour of the globes to recede from the axis of their motion, and from that we compute the quantity of their circular motion. Newton states that this holds in an immense vacuum, where nothing external or sensible exists with which the globes could be compared.
-
-The foundational question is what the rotation is relative to, given that no external body has been listed.
-
-\subsubsection*{The Epistemic Dispute}
-
-\begin{itemize}
-    \item \textit{Camp I (Substantival):} The rotation is relative to space itself, which exists independently of matter and supplies the inertial structure. The tension is the endeavour of the globes to recede from an axis fixed in that structure. \textbf{Required primitive: the spacetime manifold.}
-
-    \item \textit{Camp II (Machian):} The rotation is relative to the matter of the universe as a whole, and inertia is a relation among all masses. In a genuinely empty universe there is no such relation and therefore no tension. \textbf{Required primitive: the matter of the universe as a whole.}
-\end{itemize}
-
-Both camps accept Newton's framing that a state of motion must be relative to an external ``something,'' and both assume that spatial distance is a fundamental, irreducible primitive despite the absence of an operational method to measure it directly from the void. The dispute is merely a disagreement over which external primitive to postulate.
-
-\begin{itemize}
-    \item \textit{Camp III (Relational Geometry):} Admits no further primitives. Reads the state exclusively from the perspective of the participants already listed.
-\end{itemize}
-
-\begin{definition}[The Relational Inventory]
-\begin{itemize}
-    \item \(A\), \(B\): the two globes, each a physical spherical body. They need not be equivalent.
-    \item \(C\): the stationary material node on the cord (the relational centre of the pair).
-\end{itemize}
-\textbf{Operationally Measurable Variables:}
-\begin{itemize}
-    \item \(t_d\): light-time along the cord; the separation is \(d = c\,t_d\).
-    \item \(t_A\), \(\Delta t_A\), \(Z_A\): light-time radius of \(A\), light-time separation between two radial stations on \(A\), and the spectroscopic shift between those stations.
-    \item \(t_B\), \(\Delta t_B\), \(Z_B\): the corresponding three readings taken on \(B\).
-    \item \(Z_{sysAC}\), \(Z_{sysBC}\): spectroscopic shift of light emitted at each globe and received at \(C\).
-\end{itemize}
-\textbf{Derived and Defined Variables:}
-\begin{itemize}
-    \item \(R_{sA}\), \(R_{sB}\): horizon scales of the two globes, determined from their surface readings (\ref{eq:globes-RsA}).
-    \item \(\eta = R_{sA}R_{sB}/(R_{sA}+R_{sB})^{2}\): horizon symmetry of the pair (\href{https://willrg.com/documents/WILL_RG_R.O.M..pdf#sec:relational_waves}{R.O.M.}).
-    \item \(x_A = R_{sB}/(R_{sA}+R_{sB})\), \(x_B = R_{sA}/(R_{sA}+R_{sB})\): centre-distances as fractions of the separation, satisfying \(x_A+x_B=1\) and \(x_Ax_B=\eta\).
-    \item \(r_{AC} = x_A d\), \(r_{BC} = x_B d\): the two centre-distances. For equal globes, \(x_A=x_B=\tfrac12\) and \(r_{AC}=r_{BC}=d/2\).
-    \item \(\beta_{AC}\), \(\beta_{BC}\): tangential kinematic projections of each globe relative to \(C\).
-    \item \(\beta_{AB} = \beta_{AC}+\beta_{BC} = \beta_{AC}/x_A\): kinematic projection carried on the separation baseline.
-    \item \(\beta_{Y,AC} = \sqrt{1-\beta_{AC}^{2}}\): complementary kinematic phase on \(S^1\).
-    \item \(\beta_{R} = 0\): radial kinematic projection, vanishing because the cord holds the separation fixed.
-    \item         \(\kappa_{AC}^{2} = R_{sB}\,x_A/d\): potential projection holding \(A\) on its link to \(C\), set by its partner \(B\); likewise \(\kappa_{BC}^{2} = R_{sA}\,x_B/d\) for \(B\).
-    \item \(\kappa_{AB}^{2} = (R_{sA}+R_{sB})/d\): gravitational potential projection on the separation baseline.
-    \item \(\kappa_{cord}^{2}\): mechanical potential share carried by the cord.
-\end{itemize}
-\end{definition}
+\subsection{Newton's Rotating Globes: Purely Mechanical Closure}
+\hypertarget{sec:rotating-globes}{}\label{sec:rotating-globes}
 
 \begin{center}
-    \textbf{No spacetime container, no external time axis, no distant matter, and no intrinsic mass are entered as primitives.}
+    \textbf{No spacetime container, no external time axis, no distant matter, no optical signals, and no intrinsic mass are entered as primitives.}
 \end{center}
 
-\subsubsection*{The Reading}
+\subsubsection*{The Mechanical Observable}
 
-Light from \(A\) read at \(C\) is affected by both potential sources \(A\) and \(B\) at both ends of its path, and by the motion of \(A\):
-\begin{equation}
-Z_{sysAC} \;=\; \frac{\sqrt{1-\dfrac{R_{sA}}{r_{AC}}-\dfrac{R_{sB}}{r_{BC}}}}{\sqrt{1-\dfrac{R_{sA}}{c\,t_A}-\dfrac{R_{sB}}{d}}\;\;\beta_{Y,AC}}
-\label{eq:globes-Zsys}
-\end{equation}
+In Newton's original thought experiment, two identical globes $A$ and $B$ are joined by a physical cord in an otherwise empty void, and the rotational state is deduced directly from the tension in the cord. Under the Principle of Relational Origin (\ref{pr:relational}), no optical apparatus or external reference frame is required: the mechanical strain of the cord itself serves as a direct operational gauge of the $S^2$ binding channel $\kappa_{cord}^2$.
 
-
-\begin{remark}[The cord does not shift the light]
-\hypertarget{rem:cord-not-optical}{}\label{rem:cord-not-optical}
-The cord holds the globe on its circle but does not shift its light. Only gravity and motion enter the light reading.
+\begin{remark}[The Cord as an Internal Relational Gauge]
+\hypertarget{rem:cord-gauge}{}\label{rem:cord-gauge}
+A physical cord is a bound electromagnetic lattice. Its elastic deformation directly encodes a shift in internal binding potential $\kappa_{cord}^2$. Because the system consists strictly of the coupled participants $\{A, B, \text{cord}\}$, reading $\kappa_{cord}^2$ requires no light signals, external landmarks, or background metric.
 \end{remark}
 
-\subsubsection*{Relational Closure}
+\subsubsection*{Relational Closure Without Optical Signals}
 
-Closure (\ref{sec:closure}) is a property of the pair, evaluated on the separation baseline across both active \(S^2\) potential channels (gravitational and mechanical):
+Closure (\ref{sec:closure}) is an intrinsic property of the coupled system, evaluated on the separation baseline across both active omnidirectional $S^2$ potential channels---gravitational ($\kappa_{AB}^2$) and mechanical ($\kappa_{cord}^2$):
 \begin{equation}
-\delta \;=\; \frac{2\beta_{AB} ^{2}}{\kappa_{AB}^{2}+\kappa_{cord}^{2}} \;=\; 1
-\label{eq:globes-closure}
+\delta \;=\; \frac{2\beta_{AB}^{2}}{\kappa_{AB}^{2} + \kappa_{cord}^{2}} \;=\; 1.
+\label{eq:globes-mechanical-closure}
 \end{equation}
 
-\begin{theorem}[Restoring Closure]
-\hypertarget{thm:globes-cord}{}\label{thm:globes-cord}
-The potential held by the cord is the deficit that the gravitational channel lacks in binding the kinematic amplitude of the pair:
+\begin{theorem}[Purely Mechanical Kinematic Deduction]
+\hypertarget{thm:globes-mechanical}{}\label{thm:globes-mechanical}
+In a relationally closed two-globe system held at fixed separation ($\beta_R = 0$), the internal kinematic Push amplitude $\beta_{AB}^2$ and internal proper phase $\beta_Y$ are determined exclusively by the cord's mechanical binding potential $\kappa_{cord}^2$ and mutual gravitational pull $\kappa_{AB}^2$:
 \begin{equation}
-\kappa_{cord}^{2} \;=\; 2\beta_{AB} ^{2} - \kappa_{AB}^{2}
-\label{eq:globes-cord}
+\beta_{AB}^{2} \;=\; \frac{\kappa_{AB}^{2} + \kappa_{cord}^{2}}{2}, \qquad \beta_{Y} \;=\; \sqrt{1 - \frac{\kappa_{AB}^{2} + \kappa_{cord}^{2}}{2}}.
+\label{eq:globes-beta-from-cord}
 \end{equation}
 \end{theorem}
 
 \begin{proof}
-The pair is relationally closed (\ref{thm:relational_closure}), enforcing a closure factor of unity (\ref{def:closure_factor}). Because the fixed cord length enforces \(\beta_R=0\), the kinematic amplitude on the separation baseline is the constant invariant \(\beta_{AB} \). The Degree-of-Freedom Indifference Lemma (\ref{lem:dof-indifference}) assigns equal quadratic weight to each independent degree of freedom on the omnidirectional \(S^2\) carrier, requiring the total potential amplitude \(\kappa_{AB}^{2}+\kappa_{cord}^{2}\) to equal \(2\beta_{AB} ^{2}\). Solving for \(\kappa_{cord}^{2}\) yields \eqref{eq:globes-cord}.
+By the Relational Closure Theorem (\ref{thm:relational_closure}), the coupled $\{A, B, \text{cord}\}$ system forms a self-contained relational ledger with no external channels, enforcing a global closure factor of unity ($\delta = 1$, Definition~\ref{def:closure_factor}). Because the rigid cord constraint eliminates radial variation ($\beta_R = 0$), the kinematic state on the separation baseline is carried entirely by the constant 1-DOF $S^1$ amplitude $\beta_{AB}^2$. 
+
+By the Degree-of-Freedom Indifference Lemma (\ref{lem:dof-indifference}), each independent degree of freedom carries equal quadratic weight on the energy ledger. Consequently, the combined 2-DOF omnidirectional Pull on $S^2$ ($\kappa_{total}^2 = \kappa_{AB}^2 + \kappa_{cord}^2$) must equal twice the 1-DOF directional Push on $S^1$ ($2\beta_{AB}^2$). Solving directly for $\beta_{AB}^2$ yields the first identity in \eqref{eq:globes-beta-from-cord}. Substituting this result into the $S^1$ Carrier Conservation Theorem ($\beta_{AB}^2 + \beta_Y^2 = 1$, Theorem~\ref{thm:carrier_conservation}) fixes the internal phase projection $\beta_Y$ without invoking external coordinates or light propagation.
 \end{proof}
 
-\begin{remark}[Why the separation baseline]
-\hypertarget{rem:baseline}{}\label{rem:baseline}
-Each globe is held by its partner. On the link from \(A\) to \(C\) both projections are the separation projections scaled by \(x_A\): \(\kappa_{AC}^{2} = x_A^{2}\,\kappa_{AB}^{2}\) and \(\beta_{AC} = x_A\,\beta_{AB} \). Closure (\ref{cor:condition}) on each link is equal to closure on the separation for equal and unequal globes. On the separation, free circular equilibrium reproduces \(R_{sA}+R_{sB}=8\pi^{2}d^{3}/(T^{2}c^{2})\), the standard horizon-scale form in \href{https://willrg.com/documents/WILL_RG_R.O.M..pdf#eq:rom}{R.O.M.}
-\end{remark}
+\begin{corollary}[Directional Orientation via Perturbation]
+\hypertarget{cor:globes-direction}{}\label{cor:globes-direction}
+Applying equal and opposite tangential impulses to the globes tests the relative orientation of the impulse against the existing $S^1$ directional loop without referencing an external grid. If the cord tension increases ($\Delta \kappa_{cord}^2 > 0$), Closure requires $\Delta \beta_{AB}^2 = \frac{1}{2}\Delta \kappa_{cord}^2 > 0$, proving the impulse aligns with the existing $S^1$ orientation; if tension decreases ($\Delta \kappa_{cord}^2 < 0$), the impulse opposes it.
+\end{corollary}
 
-Equation \eqref{eq:globes-cord} defines three geometric regimes:
+\begin{tcolorbox}[colback=gray!5, colframe=black!80!black, title=\textbf{Resolution of Newton's Rotating Spheres Paradox}]
+Newton interpreted cord tension in an empty universe as proof of acceleration relative to an unobservable \emph{absolute space container}. WILL Relational Geometry resolves the paradox using Newton's exact mechanical premise while rejecting the container:
 \begin{itemize}
-    \item \(2\beta_{AB} ^{2} < \kappa_{AB}^{2}\): in-fall (slack cord).
-    \item \(2\beta_{AB} ^{2} = \kappa_{AB}^{2}\): free circular equilibrium (\(\kappa_{cord}^{2}=0\)).
-    \item \(2\beta_{AB} ^{2} > \kappa_{AB}^{2}\): outward recession bounded by the taut cord (Newton's loaded state).
+    \item \textbf{Tension is Internal Ledger Partitioning:} Cord tension ($\kappa_{cord}^2 > 0$) is not caused by motion against a void; it is the $S^2$ potential channel required to close the energy ledger of an active $S^1$ kinematic state ($\beta_{AB}^2 > 0$).
+    \item \textbf{Zero-Spin Limit:} When $\kappa_{cord}^2 + \kappa_{AB}^2 = 0$, Theorem~\ref{thm:globes-mechanical} yields $\beta_{AB}^2 = 0$ and $\beta_Y = 1$, distinguishing rest from rotation purely by internal energy partition rather than spatial coordinates.
 \end{itemize}
+\end{tcolorbox}
 
-The causal order runs from the kinematic amplitude to the cord. The cord does not generate the state; it holds the remainder of the geometric ledger.
 
-\subsubsection*{Newton's Question Answered}
 
-Newton demands the ``quantity of the circular motion.'' Inverting the optical reading \eqref{eq:globes-Zsys} isolates the kinematic amplitude:
-\begin{equation}
-\boxed{\;\beta_{AC}^{2} \;=\; 1 - \frac{1-\dfrac{R_{sA}}{r_{AC}}-\dfrac{R_{sB}}{r_{BC}}}{Z_{sysAC}^{2}\left(1-\dfrac{R_{sA}}{c\,t_A}-\dfrac{R_{sB}}{d}\right)}\;}
-\label{eq:globes-answer}
-\end{equation}
-with \(\beta_{AB} = \beta_{AC}/x_A\) on the separation baseline.
-
-\begin{remark}[Why one reading does not suffice]
-\hypertarget{rem:two-readings}{}\label{rem:two-readings}
-A single reading at \(C\) contains both gravity and motion. The surface readings and the light-times give the gravity at both ends of the light path. What remains in the reading is the motion of \(A\).
-\end{remark}
-
-\subsubsection*{The Surface Reading}
-
-Two radial stations on \(A\) at light-time radii \(t_A\) and \(t_A+\Delta t_A\) carry gravitational potential \(\kappa^{2}=R_{sA}/r\). The spectroscopic shift between them is the ratio of their phases:
-\begin{equation}
-Z_A \;=\; \sqrt{\frac{1-\dfrac{R_{sA}}{c\,(t_A+\Delta t_A)}}{1-\dfrac{R_{sA}}{c\,t_A}}}
-\label{eq:globes-ZA}
-\end{equation}
-Inverting \eqref{eq:globes-ZA} yields the horizon scale of \(A\):
-\begin{equation}
-R_{sA} \;=\; \frac{c\left(Z_A^{2}-1\right)}{\dfrac{Z_A^{2}}{t_A}-\dfrac{1}{t_A+\Delta t_A}}
-\label{eq:globes-RsA}
-\end{equation}
-and identically for \(R_{sB}\) from \(Z_B\), \(t_B\), \(\Delta t_B\). Three shifts (\(Z_A, Z_B, Z_{sysAC}\)) and five light-times (\(t_A, \Delta t_A, t_B, \Delta t_B, t_d\)) close the system, with \(Z_{sysBC}\) providing an over-determined consistency check. The constant \(c\) cancels in every ratio of this section. Each horizon scale from \eqref{eq:globes-RsA} contains one factor of \(c\), and each ratio divides it by \(c\) times a light-time.
-
-\subsubsection*{The Operational Algorithm}
-
-\begin{enumerate}[noitemsep]
-    \item \textbf{Measure separation:} Compute \(d = c\,t_d\) from the cord light-time.
-    \item \textbf{Measure horizon scales:} Evaluate \(R_{sA}\) and \(R_{sB}\) from the surface readings via \eqref{eq:globes-RsA}.
-    \item \textbf{Locate the relational centre:} Compute \(\eta = R_{sA}R_{sB}/(R_{sA}+R_{sB})^{2}\), the fractions \(x_A, x_B\), and the centre-distances \(r_{AC}=x_Ad\), \(r_{BC}=x_Bd\).   
-    \item  \textbf{Evaluate gravitational potentials:} Compute \(\kappa_{AC}^{2}=R_{sB}\,x_A/d\), \(\kappa_{AB}^{2}=(R_{sA}+R_{sB})/d\), and the potentials at the surface of \(A\) and at \(C\).
-    \item \textbf{Extract kinematic amplitude:} Solve \eqref{eq:globes-answer} for \(\beta_{AC}^{2}\). Divide \(\beta_{AC}\) by \(x_A\) to obtain \(\beta_{AB} \).
-    \item \textbf{Compute cord load:} Evaluate \(\kappa_{cord}^{2}=2\beta_{AB} ^{2}-\kappa_{AB}^{2}\) via \eqref{eq:globes-cord}.
-\end{enumerate}
-The reading \(Z_{sysBC}\) supplies a consistency check: \(\beta_{BC}\) recovered independently from \(Z_{sysBC}\) satisfies \(\beta_{BC} = x_B\beta_{AB} \).
-
-\begin{remark}[Optional period]
-Because the globes co-rotate with the cord, their mutual arrangement is static and a period counted against an external sky is absent from the inventory. If a time period is desired for comparison with clock conventions, it is a derived label:
-\begin{equation}
-T \;=\; \frac{2\pi t_d}{\beta_{AB} },
-\qquad
-N \;=\; \frac{T}{t_d} \;=\; \frac{2\pi}{\beta_{AB} },
-\label{eq:globes-period}
-\end{equation}
-where \(N\) is the number of cord light-crossings per derived revolution.
-\end{remark}
-
-\subsubsection*{Effective Separation and the Tension--Eccentricity Isomorphism}
-
-\paragraph{Step 1: Effective separation.}
-The effective separation \(d_{eff}\) is the distance at which gravity alone would sustain the observed kinematic amplitude (\(\kappa_{cord}^{2}=0\)):
-\begin{equation}
-d_{eff} \;=\; \frac{R_{sA}+R_{sB}}{2\beta_{AB} ^{2}}
-\end{equation}
-Because the cord is under tension, the physical separation \(d\) is held outward from this free gravitational equilibrium. The fractional displacement is
-\begin{equation}
-\frac{\Delta d}{d} \;=\; 1-\frac{d_{eff}}{d} \;=\; 1-\frac{\kappa_{AB}^{2}}{2\beta_{AB} ^{2}} \;=\; \frac{\kappa_{cord}^{2}}{2\beta_{AB} ^{2}}
-\end{equation}
-A slack cord returns \(d_{eff}=d\) identically.
-
-\paragraph{Step 2: Tension \(\equiv\) eccentricity.}
-The unclosed gravitational ratio of the pair is
-\begin{equation}
-\delta_{grav} \;=\; \frac{2\beta_{AB} ^{2}}{\kappa_{AB}^{2}}
-\end{equation}
-If the cord is cut, the instantaneous state becomes the periapsis of a free path whose eccentricity equals the deviation of \(\delta_{grav}\) from circular equilibrium (\href{https://willrg.com/documents/WILL_RG_R.O.M..pdf#sec:rel_ecc}{R.O.M. eccentricity section}):
-\begin{equation}
-e \;=\; \delta_{grav} - 1 \;=\; \frac{2\beta_{AB} ^{2}}{\kappa_{AB}^{2}} - 1
-\end{equation}
-Combining \eqref{eq:globes-cord} and the eccentricity expression yields
-\begin{equation}
-\boxed{\;\kappa_{cord}^{2} \;=\; \kappa_{AB}^{2}\,e\;}
-\end{equation}
-Material stress and orbital eccentricity are the same geometric deficit read at different phenomenological boundaries.
-
-\paragraph{Step 3: Translation to legacy units.}
-Expressed in conventional force units, the cord tension is the dimensionless share \(\kappa_{cord}^{2}\) weighted by the horizon symmetry of the pair:
-\begin{equation}
-\boxed{\;F_{cord} \;=\; \eta\,\frac{(R_{sA}+R_{sB})\,c^{4}}{4G\,d}\;\kappa_{cord}^{2}\;}
-\label{eq:globes-tension}
-\end{equation}
-Both ends of the cord return the same value identically, for any pair of horizon scales. Substituting legacy labels for equal globes (\(\eta=\tfrac14\), \(R_{sA}=R_{sB}=2Gm/c^{2}\), \(d=2a\), \(\beta_{AB} =2v/c\)) gives
-\begin{equation}
-F_{cord} \;=\; \frac{mv^{2}}{a} - \frac{Gm^{2}}{4a^{2}},
-\end{equation}
-which is the classical expression. The classical tension formula is not an independent dynamical law; it is the dimensionless deficit \(\kappa_{cord}^{2}\) expressed in conventional mass and force units.
-
-\begin{remark}
-In \href{https://willrg.com/documents/WILL_RG_II.pdf#sec:globes-galactic}{WILL RG Part II sec:globes-galactic}, this same closure deficit \(\kappa_{cord}^{2} = 2\beta_{AB} ^{2} - \kappa_{AB}^{2}\) governs galactic rotation profiles without dark matter.
-\end{remark}
-
-\subsubsection*{Legacy Concepts in Relational Geometry}
+\subsection{Multi-Channel Closure and Cross-Domain Ledger Equivalence}
+\hypertarget{sec:multi-channel-closure}{}\label{sec:multi-channel-closure}
 
 \begin{center}
-\begin{tabular}{|l|l|}
-\hline
-Extra primitive & Role in the relational algebra \\
-\hline
-Container / absolute space & none \\\hline
-External time axis & none \\\hline
-Intrinsic mass of \(A\) or \(B\) & none \\\hline
-\(G\), \(M\) as sources & none; unit labels only \\\hline
-Distant cosmic matter & none \\\hline
-Force as a primitive & none; the cord carries \(\kappa_{cord}^{2}\) \\\hline
-Energy as intrinsic property & none; energy is the relational measure \(\kappa_{X,AC}/\beta_{Y,AC}\) of Change\\\hline
-Period versus the sky & none; \(T=2\pi t_d/\beta_{AB} \) is optional\\
-\hline
-\end{tabular}
+    \textbf{All physical measurements sample projections of a single dimensionless state ledger.}
 \end{center}
 
-\subsubsection*{Conclusion}
+\subsubsection*{Conjugate Ledger Projections}
 
-This transforms the problem into a self-contained, mathematically transparent description of the objects and their relations. The classical and Machian routes require an absolute container and distant masses to balance an equation that is already algebraically closed as a pure unitless ratio. The computation Newton demanded is closed within the listed inventory: the quantity of circular motion is \(\beta_{AB} ^{2}\) and the load in the cord is \(\kappa_{cord}^{2}\). The question of what the rotation is relative to is operationally inert; Camp I's manifold and Camp II's cosmic matter are surplus to the computation Newton himself demanded.
+Every empirical measurement registers a state difference between two configurations $A$ and $B$ governed by the Universal Energy Symmetry Law:
+\begin{equation}
+\Delta E_{A \to B} + \Delta E_{B \to A} \;=\; 0, \qquad \Delta \hat{E}_{A \to B} \;=\; \frac{\Delta E_{A \to B}}{E_0} \;=\; \frac{\kappa_{X,B}}{\beta_{Y,B}} - \frac{\kappa_{X,A}}{\beta_{Y,A}}.
+\label{eq:dimensionless-symmetry-law}
+\end{equation}
 
-\vspace{1em}
-\noindent
-\fbox{%
-\begin{minipage}{0.96\textwidth}
-\centering
-\vspace{0.4em}
-\textsc{Spacetime \(\equiv\) Energy}
-\vspace{0.4em}
-\end{minipage}%
-}
+At any configuration $o$, the internal phase projections $\kappa_{Xo} \in (0,1]$ on $S^2$ and $\beta_{Yo} \in (0,1]$ on $S^1$ form two dimensionless combinations -- the conservation quotient $q_o$ and the spacetime phase product $\tau_o$:
+\begin{equation}
+q_o \;=\; \frac{\kappa_{Xo}}{\beta_{Yo}} \;=\; \frac{1 + z_{\beta,o}}{1 + z_{\kappa,o}}, \qquad \tau_o \;=\; \kappa_{Xo}\beta_{Yo} \;=\; \frac{1}{(1 + z_{\kappa,o})(1 + z_{\beta,o})}.
+\label{eq:q-tau-definitions}
+\end{equation}
 
-\subsubsection*{Resolution of Objections}
+Inverting \eqref{eq:q-tau-definitions} via unit-circle conservation ($\kappa_o^2 + \kappa_{Xo}^2 = 1$ and $\beta_o^2 + \beta_{Yo}^2 = 1$) isolates the active carrier amplitudes and the global binding invariant $\beta^2 = \kappa_o^2 - \beta_o^2$:
+\begin{equation}
+\kappa_o^2 \;=\; 1 - q_o\tau_o, \qquad \beta_o^2 \;=\; 1 - \frac{\tau_o}{q_o}, \qquad \beta^2 \;=\; \frac{\tau_o(1 - q_o^2)}{q_o}.
+\label{eq:carrier-inversion}
+\end{equation}
 
-\textbf{Objection 1: Asymmetric globes and the massless centre.}
-\textit{Claim:} With unequal globes, the rotation centre cannot be located without positing intrinsic mass parameters.
-\textit{Resolution:} The centre-distances \(r_{AC}\) and \(r_{BC}\) follow directly from the surface-measured horizon scales \(R_{sA}\) and \(R_{sB}\) via \(x_A = R_{sB}/(R_{sA}+R_{sB})\). Mass and \(G\) are unit-conversion factors with no role in the dynamics (\href{https://willrg.com/documents/WILL_RG_R.O.M..pdf#thm:factorization}{Factorization Theorem}), as demonstrated in \href{https://willrg.com/documents/WILL_RG_R.O.M..pdf#sec:relational_parameterization}{Relational Parameterization}, \href{https://willrg.com/documents/WILL_RG_R.O.M..pdf#sec:absolute_scale}{Absolute Scale}, the \href{https://willrg.com/documents/WILL_RG_R.O.M..pdf#sec:S2test}{S2 Star Test}, \href{https://willrg.com/documents/WILL_RG_R.O.M..pdf#sec:mercury}{Mercury Precession}, and the \href{https://willrg.com/documents/WILL_RG_R.O.M..pdf#sec:L1}{Earth--Sun L1 Point}.
+By the Factorization Theorem ($X = \hat{X} \cdot S_X$), quantities assigned to distinct dimensional categories in legacy physics reduce to algebraic slices of $(q, \tau)$ multiplied by external unit-conversion factors $S_X(R_s; c, G)$:
+\begin{align}
+\hat{r}_o &\;=\; \frac{r_o}{R_s} \;=\; \frac{1}{1 - q_o\tau_o}, &
+\hat{\rho}_{\text{field},o} &\;=\; \frac{\rho_{\text{field},o}}{\rho_{\max}} \;=\; 1 - q_o\tau_o, \label{eq:slice-length-density} \\
+\hat{\omega} &\;=\; \omega\frac{R_s}{c} \;=\; 2\left[\frac{\tau_o(1 - q_o^2)}{q_o}\right]^{3/2}, &
+\hat{T} &\;=\; T\frac{c}{R_s} \;=\; \pi\left[\frac{q_o}{\tau_o(1 - q_o^2)}\right]^{3/2}, \label{eq:slice-freq-period} \\
+e &\;=\; \frac{q_a\tau_a - q_p\tau_p}{2 - (q_p\tau_p + q_a\tau_a)}, &
+\Omega_\phi &\;=\; \frac{1}{4}\left[3 - \frac{2\tau_o(1 - q_o^2)}{q_o}\right]\left[2 - (q_p\tau_p + q_a\tau_a)\right], \label{eq:slice-ecc-precession}
+\end{align}
+where subscripts $p$ and $a$ denote periapsis and apoapsis turning points ($\beta_R = 0$). Distance, density, frequency, and angular precession are distinct coordinate projections of a single dimensionless state transition on $S^1 \times S^2$.
 
-\textbf{Objection 2: The measurement paradox.}
-\textit{Claim:} Measurement at \(C\) requires a detector, introducing a third body.
-\textit{Resolution:} \(C\) is not an empty coordinate; it is the stationary material node on the cord. Reading the shift at \(C\) uses the existing material inventory without introducing an external body.
+\subsubsection*{General Multi-Channel Closure}
 
-\textbf{Objection 3: Ontological misalignment.}
-\textit{Claim:} The mechanical bond acts between \(A\) and \(B\), whereas the optical ledger is read from \(A\) to \(C\).
-\textit{Resolution:} Because the relative radial velocity between \(A\) and \(B\) vanishes, direct \(A\)--\(B\) light exchange carries no relative kinematic shift. The active optical relations are \(AC\) and \(BC\), and the separation-baseline projection is their sum, \(\beta_{AB} =\beta_{AC}+\beta_{BC}\).
+\begin{theorem}[Multi-Channel Relational Closure]
+\hypertarget{thm:multi-channel-closure}{}\label{thm:multi-channel-closure}
+In a relationally closed system ($\delta = 1$) comprising $M$  1-DOF directional $S^1$ channels $\beta_j^2$ and $N$ 2-DOF omnidirectional $S^2$ channels $\kappa_i^2$ (gravitational, mechanical, electromagnetic, acoustic, or nuclear), the global energy ledger obeys:
+\begin{equation}
+2\sum_{j=1}^{M} \beta_j^2 \;=\; \sum_{i=1}^{N} \kappa_i^2.
+\label{eq:multi-channel-closure}
+\end{equation}
+\end{theorem}
 
-\textbf{Objection 4: Optical propagation delays.}
-\textit{Claim:} Rotating systems incur Sagnac or Shapiro delays, corrupting \(t_d\).
-\textit{Resolution:} A Sagnac phase shift requires an enclosed area, whereas the \(AC\) light path is one-dimensional. Shapiro delay is a coordinate-dependent correction derived from a posited background metric. The reading \(Z_{sysAC}\) and the light-times are the observables. They already contain the gravitational phase, so adding metric delay terms would count it twice.
+\begin{proof}
+By the Closure Theorem (\ref{thm:closure}), the net ledger of a self-contained system sums to unity ($\delta = 1$). By the Degree-of-Freedom Indifference Lemma (\ref{lem:dof-indifference}), each independent degree of freedom carries equal quadratic weight regardless of physical modality. Every $S^1$ kinematic channel spans 1 directional degree of freedom, whereas every $S^2$ potential channel spans 2 omnidirectional degrees of freedom. Summing over all active channels equates twice the total $S^1$ projection to the total $S^2$ projection, yielding \eqref{eq:multi-channel-closure}.
+\end{proof}
 
-\textbf{Objection 5: The grounding objection.}
-\textit{Claim:} Even if absolute space or cosmic matter is not needed to compute the readings, it may still be real, and may still ground the inertial structure that the relational ledger describes. Operational redundancy does not entail ontological redundancy.
-\textit{Resolution:} This reply is available, but it is not a reply within physics. Physics distinguishes its posits from metaphysics precisely by requiring operational consequences. A primitive that alters no light-time, spectroscopic shift, or derived ratios is operationally inert and therefore has zero explanatory power over the phenomenon. The relational inventory closes the computation without it. The historical dispute therefore survives only as a question about grounding, not as a question about physics. If a new, testable consequence is ever derived from one of those ontologies, the question reopens; until then, the physical answer is complete.
+\begin{corollary}[Blind-Channel Reconstruction]
+\hypertarget{cor:blind-channel}{}\label{cor:blind-channel}
+If $N + M - 1$ channels of a closed system are determined empirically, the remaining unmeasured channel $\kappa_k^2$ (or $\beta_m^2$) is fixed algebraically without direct instrumentation in domain $k$:
+\begin{equation}
+\kappa_k^2 \;=\; 2\sum_{j=1}^{M} \beta_j^2 - \sum_{i \neq k}^{N} \kappa_i^2, \qquad \beta_m^2 \;=\; \frac{1}{2}\sum_{i=1}^{N} \kappa_i^2 - \sum_{j \neq m}^{M} \beta_j^2.
+\label{eq:blind-channel}
+\end{equation}
+\end{corollary}
+
+\begin{corollary}[Acoustic-Mechanical Deduction of Optical Redshift]
+\hypertarget{cor:acoustic-optical}{}\label{cor:acoustic-optical}
+In the two-globe tether system (\ref{sec:rotating-globes}), let each half-cord have rest length $L$, mass ratio $\mu_{\text{cord}} = m_{\text{cord}} / m_{\text{globe}}$, longitudinal acoustic wave speed $c_s = \sqrt{Y/\rho_{\text{cord}}}$ with dimensionless acoustic ratio $\beta_s = c_s / c$, and fractional tensile strain $\epsilon = \Delta L / L$ evaluated at the globe attachment. The mechanical binding channel is $\kappa_{\text{cord}}^2 = 2\mu_{\text{cord}}\beta_s^2\epsilon$, which determines the optical transverse Doppler shift $z_\beta$ of the globes via solid-state strain and acoustic stiffness alone:
+\begin{equation}
+1 + z_\beta \;=\; \frac{1}{\beta_Y} \;=\; \frac{1}{\sqrt{1 - \frac{1}{2}\kappa_{AB}^2 - \mu_{\text{cord}}\beta_s^2\epsilon}}.
+\label{eq:strain-to-redshift}
+\end{equation}
+\end{corollary}
+
+\subsubsection*{Internal Stress Phase Localization and Equipotential Tethers}
+
+\begin{theorem}[Pointwise Equipotential Closure of a Rotating Solid Rod]
+\hypertarget{thm:equipotential-rod}{}\label{thm:equipotential-rod}
+Let a uniform solid rod of length $2L$, cross-sectional area $A$, and mass density $\rho$ rotate about its midpoint $x = 0$ with tip speed projection $\beta_{\text{rim}} = \omega L / c$ and Negligible self-gravity ($\kappa_{\text{grav}}^2 = 0$). At every radial position $x \in [0, L]$, the local $S^2$ tensile stress channel $\kappa_{\text{stress}}^2(x) = \frac{4\sigma(x)}{\rho c^2}$ and the local $S^1$ kinematic channel $\beta^2(x)$ sum to a constant invariant across the rod:
+\begin{equation}
+\frac{1}{2}\kappa_{\text{stress}}^2(x) + \beta^2(x) \;=\; \beta_{\text{rim}}^2.
+\label{eq:rod-pointwise-closure}
+\end{equation}
+\end{theorem}
+
+\begin{proof}
+At radial distance $x \in [0, L]$ from the rotation axis, the local kinematic projection is $\beta^2(x) = \beta_{\text{rim}}^2 (x/L)^2$. Mechanical equilibrium of the outer segment $[x, L]$ subject to the free-end boundary condition $\sigma(L) = 0$ yields the local tensile stress profile:
+\begin{equation}
+\sigma(x) \;=\; \frac{F(x)}{A} \;=\; \int_x^L \rho \omega^2 x' \, dx' \;=\; \frac{1}{2}\rho c^2 \beta_{\text{rim}}^2 \left(1 - \frac{x^2}{L^2}\right).
+\label{eq:rod-stress-profile}
+\end{equation}
+Normalizing \eqref{eq:rod-stress-profile} by the rest-energy density scale $\rho c^2$ defines the local $S^2$ tensile potential $\frac{1}{2}\kappa_{\text{stress}}^2(x) = \frac{2\sigma(x)}{\rho c^2} = \beta_{\text{rim}}^2(1 - x^2/L^2)$. Summing the $S^2$ stress term and the $S^1$ kinematic term at any point $x \in [0, L]$ eliminates $x$:
+\begin{equation}
+\frac{1}{2}\kappa_{\text{stress}}^2(x) + \beta^2(x) \;=\; \beta_{\text{rim}}^2\left(1 - \frac{x^2}{L^2}\right) + \beta_{\text{rim}}^2\left(\frac{x}{L}\right)^2 \;=\; \beta_{\text{rim}}^2,
+\end{equation}
+establishing that the rotating solid rod is an equipotential relational body with $\Delta E_{x_1 \to x_2} = 0$ for all $x_1, x_2 \in [0, L]$.
+\end{proof}
+
+\begin{remark}[Localization of the Potential Phase Factor $\kappa_{X,\text{cord}}$]
+\hypertarget{rem:phase-localization}{}\label{rem:phase-localization}
+Potential channels on $S^2$ partition into two operational classes:
+\begin{enumerate}
+    \item \textbf{Bulk Field Channels ($\kappa_{\text{grav}}^2, \kappa_{\text{EM}}^2$):} Permeate the volume of the test body, applying the phase factor $\kappa_X = \sqrt{1 - \kappa^2}$ to all internal transitions within the body.
+    \item \textbf{Contact Lattice Channels ($\kappa_{\text{cord}}^2, \kappa_{\text{stress}}^2$):} Stored within the deformed interatomic bonds of the structural medium. The associated phase factor $\kappa_{X,\text{cord}} = \sqrt{1 - \kappa_{\text{cord}}^2}$ is localized inside the stressed tether lattice itself, manifesting as a strain-induced redshift of internal lattice phonon and nuclear resonance frequencies while acting on the attached globes solely as the boundary constraint enforcing $2\beta_{AB}^2 = \kappa_{AB}^2 + \kappa_{\text{cord}}^2$.
+\end{enumerate}
+\end{remark}
+
+\begin{tcolorbox}[colback=gray!5, colframe=black!80!black, title=\textbf{Summary: Cross-Domain Ledger Identity}]
+\begin{itemize}
+    \item \textbf{Single Dimensionless Core:} Length ($\hat{r}_o$), density ($\hat{\rho}_o$), frequency ($\hat{\omega}$), and precession ($\Omega_\phi$) are algebraic projections of the phase pair $(q_o, \tau_o)$ on $S^1 \times S^2$.
+    \item \textbf{Modality Indifference:} Any closed system balances total $S^1$ directional Push against total $S^2$ omnidirectional Pull ($2\sum \beta_j^2 = \sum \kappa_i^2$), permitting mechanical strain gauges to predict optical redshifts and spectroscopic shifts to determine structural stress.
+    \item \textbf{Spatial Trade-Off in Extended Bodies:} In a rotating solid tether, energy converts continuously between central tensile stress at the hub ($\frac{1}{2}\kappa_{\text{stress}}^2(0) = \beta_{\text{rim}}^2$) and pure kinematic motion at the tip ($\beta^2(L) = \beta_{\text{rim}}^2$), maintaining a uniform relational state across the body.
+\end{itemize}
+\end{tcolorbox}
 
 
 \subsection{Earth--GPS System: Standard GR 1PN as First-Order Approximation of RG}

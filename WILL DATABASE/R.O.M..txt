@@ -177,47 +177,6 @@ $\boxed{\text{SPACETIME} \equiv \text{ENERGY}}$ $\Leftrightarrow$ $\boxed{\text{
 
 
 
-\begin{center}
-\begin{tikzpicture}[scale=2.0,>=Latex]
-% Left circle: kinematics
-\draw (0,0) circle (1);
-\draw[->] (-1.2,0) -- (1.2,0) node[right] {$\beta=\cos\theta_1$};
-\draw[->] (0,-1.2) -- (0,1.2) node[above] {$\beta_Y=\sin\theta_1$};
-% Q and legs
-\draw[->,thick] (0,0) -- (0.8,0.6) node[above right] {$E_{\beta}$};
-\draw[dashed] (0.8,0) -- (0.8,0.6);
-\draw[dashed] (0,0.6) -- (0.8,0.6);
-\node at (0.84,-0.12) {$\beta$};
-\node at (-0.14,0.6) {$\beta_Y$};
-\draw (0.25,0) arc (0:36.87:0.25);
-\node at (0.33,0.12) {$\theta_1$};
-\node at (0,-1.55) {\small \shortstack{$E_{\beta}=E_0/\beta_Y$ \\ $p_{\beta}=E_0\,\beta/\beta_Y=E_0\cot(\theta_1)$}};
-
-% Right circle: potential
-\begin{scope}[xshift=3.2cm]
-\draw (0,0) circle (1);
-\draw[->] (-1.2,0) -- (1.2,0) node[right] {$\kappa_X=\cos\theta_2$};
-\draw[->] (0,-1.2) -- (0,1.2) node[above] {$\kappa=\sin\theta_2$};
-% Q and legs
-\draw[->,thick] (0,0) -- (0.6,0.8) node[above right] {$E_{\kappa}$};
-\draw[dashed] (0.6,0) -- (0.6,0.8);
-\draw[dashed] (0,0.8) -- (0.6,0.8);
-\node at (0.6,-0.12) {$\kappa_X$};
-\node at (-0.14,0.8) {$\kappa$};
-\draw (0.25,0) arc (0:53.13:0.25);
-\node at (0.33,0.12) {$\theta_2$};
-\node at (0,-1.55) {\small \shortstack{$E_{\kappa}=E_0/\kappa_X$ \\ $p_{\kappa}=E_0\,\kappa/\kappa_X=E_0\tan(\theta_2)$}};
-\end{scope}
-
-% composition arrow
-\draw[->,thick] (1.3,0.6) -- (1.9,0.6);
-\node at (1.6,0.77) {\small compose};
-\end{tikzpicture}
-\end{center}
-
-
-\vspace{0.5cm}
-
 \hypertarget{eq:rom}{}\label{eq:rom} 
 \section{Closed Algebraic System of R.O.M. Equations}
 \hypertarget{sec:rom}{}\label{sec:rom}
@@ -288,6 +247,50 @@ No dimensional constant enters any $\hat{X}$. All dynamics are solved within the
 DESMOS: \href{https://www.desmos.com/calculator/gr7qykzicf}{https://www.desmos.com/calculator/gr7qykzicf} interactive user-friendly R.O.M. solver.
 \end{tcolorbox}
 
+
+
+\begin{center}
+\begin{tikzpicture}[scale=2.0,>=Latex]
+% Left circle: kinematics
+\draw (0,0) circle (1);
+\draw[->] (-1.2,0) -- (1.2,0) node[right] {$\beta=\cos\theta_1$};
+\draw[->] (0,-1.2) -- (0,1.2) node[above] {$\beta_Y=\sin\theta_1$};
+% Q and legs
+\draw[->,thick] (0,0) -- (0.8,0.6) node[above right] {$E_{\beta}$};
+\draw[dashed] (0.8,0) -- (0.8,0.6);
+\draw[dashed] (0,0.6) -- (0.8,0.6);
+\node at (0.84,-0.12) {$\beta$};
+\node at (-0.14,0.6) {$\beta_Y$};
+\draw (0.25,0) arc (0:36.87:0.25);
+\node at (0.33,0.12) {$\theta_1$};
+\node at (0,-1.55) {\small \shortstack{$E_{\beta}=E_0/\beta_Y$ \\ $p_{\beta}=E_0\,\beta/\beta_Y=E_0\cot(\theta_1)$}};
+
+% Right circle: potential
+\begin{scope}[xshift=3.2cm]
+\draw (0,0) circle (1);
+\draw[->] (-1.2,0) -- (1.2,0) node[right] {$\kappa_X=\cos\theta_2$};
+\draw[->] (0,-1.2) -- (0,1.2) node[above] {$\kappa=\sin\theta_2$};
+% Q and legs
+\draw[->,thick] (0,0) -- (0.6,0.8) node[above right] {$E_{\kappa}$};
+\draw[dashed] (0.6,0) -- (0.6,0.8);
+\draw[dashed] (0,0.8) -- (0.6,0.8);
+\node at (0.6,-0.12) {$\kappa_X$};
+\node at (-0.14,0.8) {$\kappa$};
+\draw (0.25,0) arc (0:53.13:0.25);
+\node at (0.33,0.12) {$\theta_2$};
+\node at (0,-1.55) {\small \shortstack{$E_{\kappa}=E_0/\kappa_X$ \\ $p_{\kappa}=E_0\,\kappa/\kappa_X=E_0\tan(\theta_2)$}};
+\end{scope}
+
+% composition arrow
+\draw[->,thick] (1.3,0.6) -- (1.9,0.6);
+\node at (1.6,0.77) {\small compose};
+\end{tikzpicture}
+\end{center}
+
+
+\vspace{0.5cm}
+
+
 \subsection*{Spectroscopic Inputs}
 $\boxed{\kappa^2 = 1-\frac{1}{(1+z_{\kappa})^2}}$  $z_{\kappa}=$ gravitational redshift \\
 $\boxed{\beta^2=1-\frac{1}{(1+z_{\beta})^{2}}}$  $z_{\beta}=$ transverse Doppler shift \\
@@ -296,6 +299,35 @@ $\boxed{\frac{1}{\kappa_{X}}=1+z_{\kappa}} $ $z_{\kappa}=$ gravitational redshif
 $\boxed{\frac{1}{\beta_{Y}}=1+z_{\beta}}$  $z_{\beta}=$ transverse Doppler shift \\
 $\boxed{\tau=\beta_{Y}\kappa_{X}}$ 
 $\boxed{\frac{1}{\tau}=Z_{sys}=(1+z_{\kappa})(1+z_{\beta})}$ 
+
+
+\subsection*{Orbital Inclination (Direct Observational Extraction)}
+The 3D spatial orientation of the orbital system is decrypted algebraically from a 1D spectroscopic light signal.
+
+\textbf{Raw Observational Inputs:}
+$T =$ Total orbital period \\
+$\Lambda_{raw}(t) = \frac{\lambda_{obs}}{\lambda_{emit}} =$ Continuous raw spectroscopic wave ratio evaluated over period $T$ \\
+$\Lambda_A = \Lambda_{raw}(-\omega_i) =$ Raw wave ratio at maximum redshift (ascending node timestamp) \\
+$\Lambda_D = \Lambda_{raw}(\pi-\omega_i) =$ Raw wave ratio at maximum blueshift (descending node timestamp) \\
+$e =$ Orbital eccentricity (extracted from temporal phase asymmetry $\Delta t_{A \to D} \neq \Delta t_{D \to A}$) \\
+$\omega_i =$ Argument of periapsis (extracted from temporal phase asymmetry) \\
+
+\textbf{Step 1: Isolate the Global Baseline and Kinetic Scale}
+$\tau = \frac{T}{\int_0^T \Lambda_{raw}(t) \, dt}$ (Global spacetime baseline) \\
+$\beta = \frac{\sqrt{3 - \sqrt{1 + 8\tau^2}}}{2}$ (Global kinetic projection) \\
+
+\textbf{Step 2: Project Local Nodal Spacetime Factors}
+$\tau_A = \sqrt{ 1 - \beta^2 \left( \frac{1+e^2+2e\cos\omega_i}{1-e^2} \right) } \sqrt{ 1 - 2\beta^2 \left( \frac{1+e\cos\omega_i}{1-e^2} \right) }$ (Spacetime factor at ascending node) \\
+$\tau_D = \sqrt{ 1 - \beta^2 \left( \frac{1+e^2-2e\cos\omega_i}{1-e^2} \right) } \sqrt{ 1 - 2\beta^2 \left( \frac{1-e\cos\omega_i}{1-e^2} \right) }$ (Spacetime factor at descending node) \\
+
+\textbf{Step 3: Isolate Directional Line-of-Sight Kinematics}
+$D_A = \Lambda_A \tau_A$ (Ascending directional ratio) \\
+$D_D = \Lambda_D \tau_D$ (Descending directional ratio) \\
+
+\textbf{Step 4: Extract Inclination}
+$i = \arcsin \left( \frac{D_A - D_D}{2\beta} \sqrt{1-e^2} \right)$ (Absolute orbital inclination)
+
+
 
 \begin{tcolorbox}[colback=white, colframe=black, title=Holographic Decryption Invariant]
 \begin{equation}
@@ -314,25 +346,25 @@ $z_{\beta o}=\frac{1}{\beta_{Yo}}-1$  (transverse Doppler shift at phase $O$) \\
 
 
 \subsection*{Global Unit-Free System Parameters (Orbit Invariants)}
-$\kappa =\sin(\theta_2)=\beta\sqrt{2}=\sqrt{1-(1+z_{\kappa})^{-2}}= \sqrt{\frac{R_{s}}{a}} = \sqrt{\frac{\rho}{\rho_{max}}}=\sqrt{\kappa_{p}^{2}(1-e)}=\sqrt{2(\kappa_{o}^{2}-\beta_{o}^{2})}=\sqrt{\frac{2\cdot a\cdot g}{c^{2}}}=\sqrt{\frac{1}{2}(3-\sqrt{1+8\tau_{o}(B_{a})^{2}})}=\kappa_{sur} \sqrt{\sin(\theta_{sur})} = \kappa_{sur} (\frac{\tau_D}{T})^{\frac{1}{3}}=\sqrt{\kappa_{o}^{2}\cdot\eta_{o}}$ (global potential amplitude projection at semi-major axis or average per cycle)\\
+$\kappa =\sin(\theta_2)=\beta\sqrt{2}=\sqrt{1-(1+z_{\kappa})^{-2}}=2\pi\sqrt{2}\ \cdot\frac{t_{d}}{T}= \sqrt{\frac{R_{s}}{a}} = \sqrt{\frac{\rho}{\rho_{max}}}=\sqrt{\kappa_{p}^{2}(1-e)}=\sqrt{2(\kappa_{o}^{2}-\beta_{o}^{2})}=\sqrt{\frac{2\cdot a\cdot g}{c^{2}}}=\sqrt{\frac{1}{2}(3-\sqrt{1+8\tau_{o}(B_{a})^{2}})}=\kappa_{sur} \sqrt{\sin(\theta_{sur})} = \kappa_{sur} (\frac{\tau_D}{T})^{\frac{1}{3}}=\sqrt{\kappa_{o}^{2}\cdot\eta_{o}}$ (global potential amplitude projection at semi-major axis or average per cycle)\\
 $\kappa_{X} = \cos(\theta_2) = \sqrt{1 - \kappa^2}=\frac{1}{(1+z_{\kappa})}$ (potential phase projection factor) \\
 $\kappa_{sur}=\sqrt{\frac{\kappa^{2}}{\sin(\theta_{sur})}}=\sqrt{\frac{2\pi}{\beta\sin(\theta_{sur})}\cdot\frac{R_{s}}{Tc}}$ (potential amplitude projection at the surface of central body) \\
-$\beta =\cos(\theta_1)=\sqrt{1-(1+z_{\beta})^{-2}}= \frac{\kappa}{\sqrt{2}} = \beta_{p}e_{X}^{-\frac{1}{2}} = \frac{2\pi a}{Tc}=(\frac{\pi R_{s}}{Tc})^{\frac{1}{3}}=\sqrt{(\kappa_{o}^{2}-\beta_{o}^{2})} =\sqrt{\frac{\kappa_{p}^{2}}{2}(1-e)}
-=\beta_{o}\frac{\sqrt{1-e^{2}}}{\sqrt{1+e^{2}+2\cdot e\cdot\cos(O)}}=\sqrt{\beta_{sys}^2 \cdot \sin(\theta_{sys})}$ (global kinetic amplitude projection (invariant transverse baseline defining the system's circular equilibrium state and semi-major axis or average per cycle)) \\
-$\beta_{Y} = \sin(\theta_1) = \sqrt{1 - \beta^2}=\frac{1}{(1+z_{\beta})}$ (kinetic phase projection factor) \\
+$\beta =\cos(\theta_1)=\sqrt{1-(1+z_{\beta})^{-2}}= \frac{\kappa}{\sqrt{2}} =2\pi \cdot\frac{t_{d}}{T}= \beta_{p}e_{X}^{-\frac{1}{2}} =(\frac{\pi R_{s}}{Tc})^{\frac{1}{3}}=\sqrt{(\kappa_{o}^{2}-\beta_{o}^{2})} =\sqrt{\frac{\kappa_{p}^{2}}{2}(1-e)}
+=\beta_{o}\frac{\sqrt{1-e^{2}}}{\sqrt{1+e^{2}+2\cdot e\cdot\cos(O)}}=\sqrt{\beta_{sys}^2 \cdot \sin(\theta_{sys})}=\frac{\sqrt{3-\sqrt{1+8\tau^{2}}}}{2}$ (global kinetic amplitude projection (invariant transverse baseline defining the system's circular equilibrium state and semi-major axis or average per cycle)) \\
+$\beta_{Y} = \sin(\theta_1) = \sqrt{1 - \beta^2}=\frac{1}{(1+z_{\beta})}=\frac{\Delta_{T}}{T}$ (kinetic phase projection factor) \\
 $\beta_{int}=\frac{\beta}{e_Y}$ (interior kinetic amplitude projection) \\
 $\tau = \kappa_{X}\beta_{Y}=\sqrt{\left(1-\kappa^{2}\right)\cdot\left(1-\beta^{2}\right)}$ (relational spacetime phase factor) \\
 $\tau_{Y}=\sqrt{1-\tau^2}=\sqrt{3\beta^{2}-2\beta^{4}}=\sqrt{\kappa^{2}+\beta^{2}-\kappa^{2}\beta^{2}}$ (relational spacetime phase factor complement) \\
 $Q=\sqrt{\kappa^2+\beta^2}=\sqrt{\frac{3}{2}}\ \kappa=\sqrt{3}\ \beta$ (total relational shift (magnitude of relational state difference)) \\
-$\beta^{2}=(\kappa_{o}^{2}-\beta_{o}^{2})=\frac{\kappa_{p}^{2}}{2}(1-e)=(\kappa_{o}^{2}-\frac{\kappa_{o}^{2}}{2\delta_{o}})=\frac{R_s}{2a}=(\frac{R_{s}}{T\cdot c}\pi)^{\frac{2}{3}}$ (square of kinetic amplitude projection - invariant binding energy in units of rest energy) \\
-$\Delta\phi=\frac{2\pi\cdot\tau_{Y}^{2}}{e_{Y}^2}=\frac{2\pi(3\beta^{2}-2\beta^{4})}{e_{Y}^2}=\frac{3\pi R_{s}}{ae_{Y}^2}-\frac{\pi R_{s}^{2}}{a^{2}e_{Y}^2}$ (precession of perihelion per cycle) \\
-$\Omega_{\phi}=\frac{\tau_{Y}^{2}}{e_{Y}^2}=\frac{3\beta^{2}-2\beta^{4}}{e_{Y}^2}$   (precession of perihelion per phase radian) \\
+$\beta^{2}=\kappa_{o}^{2}-\beta_{o}^{2}=\beta_{Yo}^{2}-\kappa_{Xo}^{2}=\beta_{Yo}^{2}\left(1-\frac{\kappa_{Xo}^{2}}{\beta_{Yo}^{2}}\right)=\frac{\kappa_{p}^{2}}{2}(1-e)=\frac{R_s}{2a}=(\frac{R_{s}}{T\cdot c}\pi)^{\frac{2}{3}}$ (square of kinetic amplitude projection - invariant binding energy normalized of rest energy) \\
+$\Delta\phi=\frac{2\pi\cdot\tau_{Y}^{2}}{e_{Y}^2}=\frac{2\pi(3\beta^{2}-2\beta^{4})}{e_{Y}^2}=\frac{\pi}{2}(3-\kappa^{2})(\kappa_{p}^{2}+\kappa_{a}^{2})=\frac{3\pi R_{s}}{ae_{Y}^2}-\frac{\pi R_{s}^{2}}{a^{2}e_{Y}^2}$ (precession of perihelion per cycle) \\
+$\Omega_{\phi}=\frac{\tau_{Y}^{2}}{e_{Y}^2}=\frac{3\beta^{2}-2\beta^{4}}{e_{Y}^2}=\frac{1}{4}(3-\kappa^{2})(\kappa_{p}^{2}+\kappa_{a}^{2})$   (precession of perihelion per phase radian) \\
 $\Omega=1-\Omega_{\phi}=\frac{O}{o}$  (constant ratio between idealised phase o and true precessing  phase O) \\
 $\Delta\varphi = 2 \arcsin( \frac{\kappa_p^2 (1 + \beta_p^2)}{2\beta_p^2 - \kappa_p^2 (1 + \beta_p^2)} )$ (gravitational deflection)\\
 $\Delta\gamma = 2 \arcsin( \frac{\kappa_p^2}{\kappa_{Xp}^2} ) $ (light deflection)\\
 
 \subsection*{Global Unit-Full System Parameters}
-$R_{s}=\frac{\beta^3}{\pi} \cdot Tc=\frac{\beta_{sur}^{3}}{\pi}\cdot\ \tau_{D}c=\kappa_{o}^{2} \cdot r_o=\frac{2\beta^{3}}{\zeta} \cdot \Delta_{t}c= \kappa_{o}^{2}\eta_{o}\cdot a=\frac{8\pi^{2}a^{3}}{T^{2}c^{2}}=\frac{r_{1} r_{2}}{r_{2} - r_{1}}(\beta_{1}^{2} - \beta_{2}^{2})=\frac{a}{2}(3-\sqrt{1+8\tau_{o}(B_{a})^{2}})=\frac{r_{o}}{2(2a-r_{o})}(4a-r_{o}-((4a-r_{o})^{2}-8a(2a-r_{o})\ (1-\tau_{o}^{2}))^{\frac{1}{2}})=\frac{2GM}{c^{2}}$(System causal horizon scale --- Schwarzschild radius)\\
+$R_{s}=\frac{\beta^3}{\pi} \cdot Tc=8\pi^{2}\cdot\frac{t_{d}^{3}}{T^{2}}=\frac{\beta_{sur}^{3}}{\pi}\cdot\ \tau_{D}c=\kappa_{o}^{2} \cdot r_o=a-a\kappa_{X}^{2}=2\beta^{4}\cdot\frac{c^{2}}{g}=\frac{2\beta^{3}}{\zeta} \cdot \Delta_{t}c= \kappa_{o}^{2}\eta_{o}\cdot a=\frac{r_{1} r_{2}}{r_{2} - r_{1}}(\beta_{1}^{2} - \beta_{2}^{2})=\frac{a}{2}(3-\sqrt{1+8\tau_{o}(B_{a})^{2}})=\frac{r_{o}}{2(2a-r_{o})}(4a-r_{o}-((4a-r_{o})^{2}-8a(2a-r_{o})\ (1-\tau_{o}^{2}))^{\frac{1}{2}})=t_{d}c-\frac{t_{d}c}{Z_{sys}\left(B_{a}\right)^{2}\left(1-\left(2\pi\frac{t_{d}}{T}\right)^{2}\right)}=\frac{2GM}{c^{2}}$(causal horizon scale --- Schwarzschild radius)\\
 $E_0=\frac{1}{2}\ \cdot\ R_{s}\frac{c^{4}}{G}$ (rest energy) \\
 $E=\frac{\kappa_{X}}{2\beta_{Y}}\cdot R_{s}\frac{c^{4}}{G}$ (total relational energy scaled by kinetic and potential projections) \\
 $E_{\beta}=\frac{1}{2\beta_Y}\cdot R_{s}\frac{c^{4}}{G}$ (energy on $S^1$ relational carrier) \\
@@ -341,13 +373,15 @@ $p_{\beta}=\frac{\beta}{2\beta_Y }\cdot R_{s}\frac{c^{3}}{G}$ (kinetic momentum)
 $p_{\kappa}= \frac{\kappa}{2\kappa_X }\cdot R_{s}\frac{c^{3}}{G}$ (potential momentum) \\
 $a=\frac{1}{\kappa^{2}} \cdot R_{s}=\frac{\beta }{2\pi} \cdot Tc=\frac{\beta_{o}c}{\omega}\cdot\frac{e_Y}{\sqrt{1+e^{2}+2e~cos(O)}}=\frac{\Delta_{to}(O)}{\zeta}\beta c=\frac{Tc\beta^{3}}{2\pi e_{Y}^2(\frac{K_{i}}{\ \sin(i)})^{2}}=\frac{e_Y}{2\pi\sin(i)}K_{i}Tc=\frac{R_{sys}}{\sin(\theta_{sys})}$ (semi-major axis) \\
 $h=\frac{e_Y}{2\beta}\cdot R_s c =\frac{\kappa^{2}}{\kappa_{o}^{2}}\cdot\beta_{T}\cdot a\cdot c=r_{o} \cdot \beta_{T} \cdot c=r_{o}^{2} \cdot \omega_{o}=a\cdot\beta c\cdot e_{Y}$ ( invariant angular momentum) \\
-$\omega=2\beta^{3} \cdot \frac{c}{R_{s}}=\beta \cdot \frac{ c}{a}$ (angular frequency) \\
-$T=\frac{\pi }{\beta^{3}} \cdot \frac{R_{s}}{c}=\frac{2\pi\sqrt{2}}{\kappa^{3}} \cdot \frac{R_{s}}{c}=\frac{2\pi }{\beta } \cdot \frac{a}{c}=\frac{2\pi}{\omega}=\frac{2\pi \Delta_{to}}{\zeta}$ (orbital period) \\
-$t=\frac{1}{\kappa^{2}}\cdot\frac{R_{s}}{c}=\frac{a}{c}$  (light radius of the system) \\
-$\tau_D = \frac{\pi \sin(\theta_{sur})^{\frac{3}{2}}}{\beta^3} \cdot \frac{R_s}{c}= T \sin(\theta_{sur})^{\frac{3}{2}}=\frac{2\pi R_{sur}}{\beta_{sur}c}=\sqrt{\frac{\pi}{G \cdot\rho_{sur}(R_{sur})}}$   (time-density invariant where $R_{sur}$ and $\beta_{sur}$  determined by the distance from center to the surface of central body and $\theta_{sur}=$ angular radius) \\
-$F=\beta^{2}\cdot\frac{E_{0}}{a}=\kappa^{2}\cdot\frac{E_{0}}{2a}$ (kinetic and potential force legacy) \\
-$g=\frac{\kappa^{4}}{2}\cdot\frac{c^{2}}{R_{s}}=\frac{\kappa^{2}c^{2}}{2a}=\frac{GM}{a^2}$ (gravitational acceleration) \\
-$M=\frac{1}{2} \cdot \frac{R_s c^2}{G}=\frac{\beta^{3}}{2\pi}\cdot T\frac{c^{3}}{G}=\beta^{2} \cdot a\frac{c^{2}}{G}=4\pi\rho a^{3}=\frac{E_0}{c^2}$ (mass parameter) \\
+$\omega=2\beta^{3} \cdot \frac{c}{R_{s}}= \frac{ \beta}{t_d}$ (angular frequency) \\
+$T=\frac{\pi }{\beta^{3}} \cdot \frac{R_{s}}{c}=\frac{2\pi\sqrt{2}}{\kappa^{3}} \cdot \frac{R_{s}}{c}=\frac{2\pi }{\beta } \cdot \frac{a}{c}=\frac{2\pi}{\omega}=\frac{2\pi \Delta_{to}}{\zeta}$ (orbital period according to telescope clock) \\
+$t_d=\frac{\beta}{2\pi}\cdot T=\frac{1}{\kappa^{2}}\cdot\frac{R_{s}}{c}=\frac{a}{c}$  (light radius of the system) \\ 
+$\Delta_{T \beta}=\beta_{Y}\cdot T=\sqrt{T^{2}-(2\pi t_{d})^{2}}=\tan\left(\theta_{1}\right)\cdot2\pi t_{d}=\sqrt{\frac{1}{\beta^{2}}-1}\ \cdot2\pi t_{d}$  (orbital period according to only kinematic contribution to orbiting clock)  \\
+$\tau_D =T \sin(\theta_{sur})^{\frac{3}{2}}= \frac{\pi \sin(\theta_{sur})^{\frac{3}{2}}}{\beta^3} \cdot \frac{R_s}{c}= \frac{2\pi R_{sur}}{\beta_{sur}c}=\sqrt{\frac{\pi}{G \cdot\rho_{sur}(R_{sur})}}$   (time-density invariant where $R_{sur}$ and $\beta_{sur}$  determined by the distance from center to the surface of central body and $\theta_{sur}=$ angular radius) \\
+$F=\beta^{2}\cdot\frac{E_{0}}{a}=\kappa^{2}\cdot\frac{E_{0}}{2a}$ (kinetic and potential force legacy parameter) \\
+$g=\frac{\kappa^{4}}{2}\cdot\frac{c^{2}}{R_{s}}=\frac{\kappa^{2}c^{2}}{2a}=\frac{GM}{a^2}$ (gravitational acceleration legacy parameter) \\
+$M=\frac{1}{2} \cdot \frac{R_s c^2}{G}=\frac{\beta^{3}}{2\pi}\cdot T\frac{c^{3}}{G}=\beta^{2} \cdot a\frac{c^{2}}{G}=4\pi\rho a^{3}=\frac{E_0}{c^2}$ (mass legacy parameter) \\
+$GM=\beta^{2}\cdot t_{d}c^{3}$ (physically meaningless combination but unjustifiably popular among ontologically blind individuals)\\
 $\rho= \frac{\kappa^6}{8\pi} \cdot \frac{c^2}{G R_s^2}=\frac{\kappa^{6}}{4\pi}\cdot\frac{M}{R_{s}^{3}} =\frac{1}{8\pi}(\frac{z_{k}(z_{k}+2)}{(1+z_{k})^{2}})^{3}\cdot\frac{c^{2}}{G\cdot R_{s}^{2}}=\frac{\kappa^{2}\cdot c^{2}}{8\cdot\pi\cdot G\cdot a^{2}}$ (\href{https://willrg.com/documents/WILL_RG_I.pdf#sec:density}{relational density}) \\
 $\rho_{max}= \frac{\kappa^{4}}{8\pi}\cdot\frac{c^{2}}{GR_{s}^{2}}=\frac{1}{8\pi} \cdot \frac{c^2}{G a^2}$ (maximal density at the horizon (for non-rotating systems), $\kappa^2=1 \equiv r=R_s$; density reaches its natural bound) \\
 $\rho_{sur}=\pi \cdot \frac{1}{G\cdot\tau_{D}^{2}}=\frac{\kappa_{sur}^{6}}{8\pi}\cdot\frac{c^{2}}{GR_{s}^{2}}=\frac{\kappa_{sur}^{2}\cdot c^{2}}{8\cdot\pi\cdot G\cdot R_{sur}^{2}}$  (relational density of the central body within ($R_{sur}$) its physical radius) \\
@@ -357,12 +391,12 @@ $ R_{sur} =\frac{\sin(\theta_{sur})}{\kappa^2} \cdot R_s=a \cdot \sin(\theta_{su
 
 \subsection*{Eccentricity Relations}
 $e=\frac{2\beta_{p}^{2}}{\kappa_{p}^{2}}-1=1-\frac{2\beta_{a}^{2}}{\kappa_{a}^{2}}=\delta_{p}-1=\frac{r_{a}-r_{p}}{r_{p}+r_{a}}=1-\eta_{o}(0)=\eta_{o}(\pi)-1=\sqrt{1 - \frac{\beta_T^2 \cdot \eta_o^2}{\beta^2}}=\frac{1}{2} \cdot (-\eta_o \cos(O) + \sqrt{\eta_o^2 \cos^2(O) - 4(\eta_o - 1)} )$ (eccentricity derived from \href{https://willrg.com/documents/WILL_RG_I.pdf#sec:closure}{closure theorem}) \\
-$e_{Y}=\sqrt{1-e^{2}}$ (eccentricity's orthogonal complement ) \\
+$e_{Y}=\sqrt{1-e^{2}}=\frac{4\beta^2}{\kappa_p^2 + \kappa_a^2} = \frac{4\tau_o(1 - q_o^2)}{q_o\left[2 - (q_p \tau_p + q_a \tau_a)\right]}$ (eccentricity's orthogonal complement ) \\
 $e_{X}=\frac{1+e}{1-e}=\frac{r_{a}}{r_{p}}=\frac{\delta_{p}}{\delta_{a}}=\frac{\beta_{p}}{\beta_{a}}=\frac{\kappa_{p}^{2}}{\kappa_{a}^{2}}=\frac{\kappa_{a}^{2}\beta_{p}^{2}}{\kappa_{p}^{2}\beta_{a}^{2}}$ (shape factor; remarkable equivalence of structural ($\kappa$ on $S^2$ carrier) and dynamical ($\beta$ on $S^1$ carrier) symmetry suggesting once again that $SPACETIME \equiv ENERGY$) \\
 
 \subsection*{Local Phase Variables (Depend on local phases o and $O$)} 
 $o = \frac{O}{\Omega}$ (idealised orbital phase in radians, represent phase $o$ progression without orbital precession)  \\
-$O=\Omega \cdot o =o-\Omega_{\phi}o$ (true orbital phase with precession) \\
+$O=\Omega \cdot o =o-\Omega_{\phi}o=\arccos\left(\frac{e_{Y}^{2}\frac{t_{d}}{t_{o}}-1}{e}\right)=\arccos\left(\frac{e_{Y}^{2}\left(2+\beta^{2}-\sqrt{\beta^{4}+4\tau_{o}^{2}}\right)}{2e\kappa^{2}}-\frac{1}{e}\right)$ (true orbital phase with precession) \\
 $\eta_{o} =\frac{\kappa^{2}}{\kappa_{o}^{2}}=\frac{e_Y^2}{1+e\cdot\cos (O)}=\frac{r_o }{a}=  \frac{R_{s}}{\kappa_{o}^{2}a} = 2-\frac{2\beta_{o}^{2}}{\kappa_{o}^{2}} $ (normalised true radial distance at phase O) \\
 $\kappa_{o} =\kappa\cdot\sqrt{\frac{1+e\cdot\cos(O)}{e_{Y}^{2}}}=\sqrt{\beta_R^2 + \beta_T^2 + \beta^2}= \sqrt{\frac{R_{s}}{r_o}} = \sqrt{1-(1+z_{\kappa o})^{-2}} =\kappa_{p}\sqrt{\frac{1+e\cos (O)}{1+e}}=\kappa\ \cdot\eta_{o}^{-\frac{1}{2}}=\sqrt{\beta^{2}+\beta_{o}^{2}}=\sqrt{\kappa_{sur}^2 \cdot \sin(\theta_{sur,o})}$ (local amplitude potential projection at the phase $O$) \\
 $\kappa_{Xo} = \sqrt{1 - \kappa_o^{2}}=(z_{\kappa o}+1)^{-1}$   (potential phase projection at phase $O$) \\
@@ -377,7 +411,7 @@ $\tau_{Yo}=\sqrt{1-\tau_{o}^2}$  (complement spacetime factor at phase O) \\
 
 $r = r_o=  \frac{1}{\kappa_o^2} \cdot R_s=a\frac{e_{Y}^{2}}{1+e\cos (O)} =\frac{T}{2\pi}\cdot\beta c\cdot\frac{e_{Y}^{2}}{1+e\cdot\cos(O)}= a \cdot \eta_{o}$  (radial distance at phase $O$) \\
 $\omega_{o}=\beta_{T}\kappa_{o}^{2}\cdot\frac{c}{R_{s}}=\frac{\beta_{T}}{t_{o}}=\beta_{T}\cdot\frac{c}{r_{o}}=\frac{\beta_{T}^{2}}{\beta\ e_{Y}}\cdot\frac{c}{a}= 2\beta^3\frac{(1+e\cos(O))^2}{e_{Y}^{3}} \cdot \frac{c}{R_s}=\frac{\beta\cdot c}{a}\cdot\frac{(1+e\cdot cos(O))^{2}}{e_{Y}^{3}}$ (angular frequency at phase O) \\
-$F_o=\beta_{o}^{2}\cdot\frac{E_{0}}{r_{o}}=\frac{\kappa_{o}^{2}}{2\delta_{o}}\cdot\frac{E_{0}}{r_{o}}$ (kinetic and potential force at phase O legacy) \\
+$F_o=\beta_{o}^{2}\cdot\frac{E_{0}}{r_{o}}=\frac{\kappa_{o}^{2}\delta_{o}}{2}\cdot\frac{E_{0}}{r_{o}}$ (kinetic and potential force at phase O legacy) \\
 $t_o=\frac{1}{\kappa_o^2} \cdot \frac{R_s}{c}=\frac{ r_o}{c}$ (light time scale at phase O) \\
 
 
@@ -392,15 +426,18 @@ $\Delta_{t}  =\frac{\zeta}{2\beta^{3}}\cdot \frac{R_s}{c}= \frac{\zeta}{2\pi} \c
 
 
 \subsection*{Relational Geometry (WILL)} 
-$\theta_{1} = \arccos(\beta)$  (distribution angle on $S^1$, non-operational)  \\
-$\theta_{2} = \arcsin(\kappa)$ (distribution angle on $S^2$, non-operational) \\
+$\theta_{1} = \arccos(\beta)$  (distribution angle on $S^1$)  \\
+$\theta_{2} = \arcsin(\kappa)$ (distribution angle on $S^2$) \\
 $\kappa^2=2\beta^2$  (\href{https://willrg.com/documents/WILL_RG_I.pdf#sec:closure}{Closure Theorem}) \\
 $\Delta E_{A \to B} + \Delta E_{B \to A} = 0\quad \Delta E_{A \to B} = E_0 ( \frac{\kappa_{X,B}}{\beta_{Y,B}} - \frac{\kappa_{X,A}}{\beta_{Y,A}} ); \quad  \Delta E_{B \to A} = E_0 ( \frac{\kappa_{X,A}}{\beta_{Y,A}} - \frac{\kappa_{X,B}}{\beta_{Y,B}} )$ (\href{https://willrg.com/documents/WILL_RG_I.pdf#sec:energy-symmetry}{\textbf{Energy Symmetry Law}} is the universal relational energy ledger, the origin of causality) \\
 $\Delta_{Q} = Q_{o}^{2}-Q^{2}$ (phase relational shift amplitude at phase $O$) \\
 $B_{a} = \arccos(1-\delta_p) = \arccos(-e)=\arccos(1-\frac{2\beta_{p}^{2}}{\kappa_{p}^{2}})=\arccos(\frac{2\beta_{a}^{2}}{\kappa_{a}^{2}}-1)$ (ascending orbital balance point where $a=r$ and $\kappa_o^2=2\beta_o^2$ are true) \\
 $B_{d} = 2\pi-\arccos(-e)$ (descending orbital balance point where $a=r$ and $\kappa_o^2=2\beta_o^2$ are true) \\
 $2\beta^3 = \beta \cdot \kappa^2 =\omega \cdot \frac{R_s}{c}$ (relational orbital phase progression (just $\beta$ times $\kappa^2=2\beta^2$)) \\ 
-
+$\left(\frac{\Delta_{T}}{T}\right)^{2}+\left(2\pi\frac{t_{d}}{T}\right)^{2}=1$\\
+$\kappa_{p}^{2}\kappa_{a}^{2}=\frac{4\beta^{4}}{1-e^{2}}$ \\
+$\kappa_{p}^{2}+\kappa_{a}^{2}=\frac{4\beta^{2}}{1-e^{2}}$\\
+$2 \sum_{j=1}^{M} \beta_j^2 = \sum_{i=1}^{N} \kappa_i^2 = \kappa_{\text{grav}}^2 + \kappa_{\text{elastic}}^2 + \kappa_{\text{EM}}^2 + \kappa_{\text{thermal}}^2 + \dots$ (General Multi-Channel Closure Principle)\\
 
 \subsection*{Perihelion Relations} 
 $\kappa_{p} = \kappa\sqrt{\frac{1}{1-e}} = \sqrt{\frac{2\beta^2}{1-e}}=Q_{p}\sqrt{\frac{2}{3+e}}$ (potential projection at perihelion) \\
@@ -1292,10 +1329,11 @@ Observed value $a_{JDATA} = 778.57 \times 10^9 \text{ m}$.
 
 The reconstruction of the Schwarzschild radius ($R_s$) and the orbital scale ($a$) from disparate chronometric cycles ($T, e$) demonstrates that there is a constant, direct, invariant relation between:
 \begin{itemize}
-    \item \textbf{potential } geometry ($\kappa^2$ - \textbf{"spacetime structure"})
-    \item and system's \textbf{kinetic} ($\beta^2$- \textbf{"energy dynamics"})
-both functioning as relational measures of state difference, derived directly from the \href{https://willrg.com/documents/WILL_RG_I.pdf#pr:unifying}{foundational unification principle $\boxed{\textbf{SPACETIME} \;\equiv\; \textbf{ENERGY}}$ (pr:unifying}).
+    \item \textbf{potential } Pull ($\kappa^2$ - \textbf{"spacetime structure"})
+    \item and system's \textbf{kinetic} Push ($\beta^2$- \textbf{"energy dynamics"})
+both functioning as relational measures of state difference, derived directly from the \href{https://willrg.com/documents/WILL_RG_I.pdf#thm:WILL}{WILL theorem}
 \end{itemize}
+$\boxed{\textbf{WILL} \; \equiv \;\textbf{SPACE-TIME-ENERGY}}$ .
 \end{proof}
 
 \begin{tcolorbox}[colback=blue!5, colframe=black!80!black, title=Test it yourself]
@@ -1303,11 +1341,29 @@ DESMOS: \href{https://www.desmos.com/calculator/mjen4ms452}{https://www.desmos.c
 COLAB: \href{https://colab.research.google.com/github/AntonRize/WILL/blob/main/Colab_Notebooks/Mercury-Sun_Relational_Parameterization.ipynb}{Mercury-Sun\_Relational\_Parameterization.ipynb}
 \end{tcolorbox}
 
+
+\subsection{Epistemological Context: Comparison with Duff's Zero-Constant Model}
+\label{sec:duff_comparison}
+
+Duff \cite{trialogue2002} showed that dimensionful constants ($G, \hbar, c$) are unit artifacts, reducing all physical observables to dimensionless ratios by referencing a Planck black hole ($R_s = \lambda_C$).
+
+However, Duff's proof is deconstructive. It relies on standard General Relativity, differential geodesics, and the classical parameterization $R_s = 2Gm/c^2$.
+
+RG is generative. Rather than defining $R_s$ through $G$ and mass $M$, R.O.M. determines $R_s$ directly from chronometric observables:
+\begin{equation}
+R_s = \frac{\beta^3}{\pi} T c = \kappa_o^2 r_o
+\end{equation}
+The physical state $X$ factors into an autonomous unitless core $\hat{X}$ and an external unit scale $S_X$:
+\begin{equation}
+X = \hat{X}(\beta, \kappa, e, O, i) \cdot S_X(R_s; c, G)
+\end{equation}
+While Duff uses unit choices ($c=\hbar=G=1$) to remove constants, RG demonstrates that the unitless core $\hat{X}$ independently determines all orbital dynamics. Parameters $G$ and $M$ are not merely scaled away; they are redundant.
+
 \section*{Conclusion}
 All major parameters of gravitational systems are recovered through algebraic closure without mass ($M$), gravitational constant ($G$), metric manifold, differential formalism, or external temporal flow.
 
-\begin{corollary}[Epistemic Mandate and Parameter Parsimony]
-If a system's generative chain is algebraically complete without a specific parameter, that parameter is an emergent scaling constant rather than a fundamental primitive. Because the structural and dynamical states ($e, \Delta\varphi, R_s, a$) are closed using only dimensionless spectroscopic and chronometric ratios ($e, \theta_{\odot}, T_{ratio}, z_{sun}$), the variables $G$ and $M$ function as translation factors for legacy unit systems. Their retention is required exclusively for mapping invariant relational geometry onto the kilogram-based convention without increasing the system's predictive capacity.
+\begin{corollary}[Epistemic Hygiene and Parameter Parsimony]
+If system is algebraically complete without a specific parameter, that parameter is just units conversion rather than a fundamental primitive. Because the structural and dynamical states ($e,  \beta, \kappa$) are closed using only dimensionless spectroscopic and chronometric ratios ($e, \theta_{\odot}, T_{ratio}, z_{sun}$), the variables $c$, $G$ and $M$ function as units translation factors. Their role is reduced exclusively for mapping \textbf{metrologically independent} Relational Geometry onto local units convention. Legacy elements $c$, $G$ and $M$ does not hold any incite about the Universe, this is a perfect example of the \href{https://willrg.com/documents/WILL_RG_I.pdf#rem:mirror}{Mirroring Effect}.
 \end{corollary}
 
 \begin{tcolorbox}[colback=blue!5, colframe=black!80!black, title=COLAB: M and G independence full test]
@@ -2040,7 +2096,7 @@ The derivation utilises only the following epistemologically direct quantities (
 Using the absolute-scale formulae established in Section~\ref{sec:absolute_scale} (Method A) and the global kinematic relation \(R_{s}=T c\beta^{3}/\pi\):
 
 \begin{align}
-    R_{s\odot} &= \frac{T_{E}}{\pi}c(\sqrt{\frac12(1-\frac1{(1+z_{\odot})^{2}})\sin(\theta_{\odot})})^{3}, \\
+    R_{s\odot} &= \frac{T_{E}}{\pi}c\left(\sqrt{\frac12(1-\frac1{(1+z_{\odot})^{2}})\sin(\theta_{\odot})}\right)^{3}, \\
     \beta_{m}  &= \frac{2\pi R_{m}}{T_{m}c}, \\
     R_{s\mathrm{E}} &= \frac{T_{m}}{\pi}c\,\beta_{m}^{3}, \\
     R_{E} &= \frac{R_{s\odot}}{(1-\frac1{(1+z_{\odot})^{2}})\sin(\theta_{\odot})}.
