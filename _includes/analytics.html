@@ -13,12 +13,49 @@
      whether anyone spoke to WILL AI.
      ============================================================ -->
 
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-M4YFFSYJGF"></script>
 <script>
+  // ------------------------------------------------------------
+  // Owner mode.
+  //
+  // Open any page once with ?owner=1 on this browser and your own
+  // visits stop being counted: Google Analytics is not loaded at
+  // all, and your WILL AI chats are marked as yours in their logs.
+  // Open a page with ?owner=0 to undo it. The setting is kept in
+  // this browser only, so do it once on each browser you use.
+  // ------------------------------------------------------------
+  (function () {
+    try {
+      var q = new URLSearchParams(location.search).get("owner");
+      if (q === "1") localStorage.setItem("will_owner", "1");
+      if (q === "0") localStorage.removeItem("will_owner");
+      window.WILL_OWNER = localStorage.getItem("will_owner") === "1";
+    } catch (e) { window.WILL_OWNER = false; }
+  })();
+
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-  gtag('config', 'G-M4YFFSYJGF');
+  if (!window.WILL_OWNER) {
+    var ga = document.createElement("script");
+    ga.async = true;
+    ga.src = "https://www.googletagmanager.com/gtag/js?id=G-M4YFFSYJGF";
+    document.head.appendChild(ga);
+    // Two random labels, so the weekly report can follow one reader through
+    // one visit. They are made up on the reader's own browser and say
+    // nothing about who the reader is.
+    //   reader_id: kept on this browser, the same on every later visit.
+    //   visit_id:  new for each visit, gone when the browser tab is closed.
+    var readerId = "", visitId = "";
+    try {
+      readerId = localStorage.getItem("will_reader_id") ||
+                 Math.random().toString(36).slice(2, 10);
+      localStorage.setItem("will_reader_id", readerId);
+      visitId = sessionStorage.getItem("will_visit_id") ||
+                Math.random().toString(36).slice(2, 10);
+      sessionStorage.setItem("will_visit_id", visitId);
+    } catch (e) {}
+    gtag('js', new Date());
+    gtag('config', 'G-M4YFFSYJGF', { reader_id: readerId, visit_id: visitId });
+  }
 </script>
 
 <script>
@@ -272,33 +309,10 @@
     }
   }, true);
 
-  // The chat is React, so rather than hooking its internals, count a
-  // message whenever the person submits the textarea or presses the
-  // send control.
-  (function trackChat() {
-    if (!/\/will-ai\//.test(page)) return;
-    var count = 0;
-    function sent(how) {
-      count += 1;
-      track("will_ai_message_sent", { message_number: count, method: how });
-      if (count === 3) once("chat_engaged", "will_ai_conversation", { depth: "3_or_more" });
-    }
-    document.addEventListener("keydown", function (e) {
-      if (e.key === "Enter" && !e.shiftKey &&
-          e.target && e.target.tagName === "TEXTAREA" && e.target.value.trim()) {
-        sent("enter_key");
-      }
-    }, true);
-    document.addEventListener("click", function (e) {
-      var b = e.target.closest && e.target.closest("button");
-      if (!b) return;
-      var ta = document.querySelector("textarea");
-      var looksLikeSend = /send/i.test(b.innerText || "") ||
-                          /send/i.test(b.getAttribute("aria-label") || "") ||
-                          b.querySelector("svg");
-      if (looksLikeSend && ta && ta.value.trim()) sent("send_button");
-    }, true);
-  })();
+  // Messages, answers and errors are now reported by the chat page
+  // itself (assistant/index.html), which knows exactly when a message
+  // is sent and whether an answer came back. Guessing from key presses
+  // here would count them twice.
 
   // ----------------------------------------------------------------
   // 5. DID THEY ACTUALLY READ IT
