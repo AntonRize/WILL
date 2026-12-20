@@ -57,3 +57,28 @@ To understand why they differ, we must examine how the local frame and the dista
 Therefore, the raw local $\beta_o$ and the Doppler-shifted frequency reading at the distant telescope differ because the photon's frequency is modulated by the intermediate potential gradient ($\kappa_{Xo}$) as it travels from radius $r$ to the telescope. 
 
 To verify how local phase variables and telescope-frame observables (including the raw line-of-sight Doppler shifts $Z_{raw}$) are explicitly computed and distinguished in the algebra, you can inspect the open-source implementation in the [ROM_FULL_TEST.ipynb Colab Notebook](https://colab.research.google.com/github/AntonRize/WILL/blob/main/Colab_Notebooks/ROM_FULL_TEST.ipynb).
+
+**User:** Yes thats what Im pointing at, the kappa_X factor. The telescope reading of the period is taken as reference T and local reading of the same period then T_l=kappa_X*T right? 
+That's  makes beta=2pi*t_d/T as a telescope reading of kinetic amplitude,  and beta_l=2pi*t_d/(kappa_X*T) as local reading. Then beta_l=beta/kappa_X so kinetic readings are not equal between frames right?
+
+**Assistant (Powered by Gemini 2.5 Flash):** Your algebraic intuition correctly identifies that the measured ratio depends on which frame's clock is used to define the period, but equating the local time interval to $T_l = \kappa_{Xo} T$ introduces a category error regarding how the global invariants and local phase variables are defined.
+
+To address your point precisely: **No, you cannot scale the global orbital period $T$ simply by $\kappa_{Xo}$ to define a "local period" $T_l$ in that manner, because $T$ itself is already the global cycle invariant of the system.**
+
+As established in the [Global Unit-Full System Parameters section of R.O.M.](https://willrg.com/documents/WILL_RG_R.O.M..pdf#sec:rom), the global orbital period $T$ according to the distant reference clock is fixed by the global kinematic amplitude $\beta$ and the horizon scale $R_s$:
+
+$$T = \frac{\pi R_s}{\beta^3 c} = \frac{2\pi a}{\beta c}$$
+
+This $T$ is not a naive coordinate time coordinate that dilates point-by-point; it is the fundamental cycle invariant of the entire closed relational system. 
+
+When you examine how local times are structured in WILL Relational Geometry, the relationship between the system's global scale and local phase variations is governed by the instantaneous light time scale $t_o = r_o/c = R_s / (\kappa_o^2 c)$ and the local phase projection $\kappa_{Xo}$ (the gravitational redshift factor). 
+
+Specifically, the local proper time rate flows at the phase rate $\kappa_{Xo} \beta_{Yo}$ (the [Relational Spacetime Factor $\tau_o$](https://willrg.com/documents/WILL_RG_I.pdf#eq:tau_observable)), meaning clocks tick slower in the potential well by $\kappa_{Xo}$. However, the global kinematic amplitude $\beta$ is a \textit{global invariant} of the orbit ($\beta^2 = \kappa_o^2 - \beta_o^2$), representing the invariant binding energy partition of the system as proven in the [Vis-Viva section of R.O.M.](https://willrg.com/documents/WILL_RG_R.O.M..pdf#sec:vis-viva). It is not scaled up by $1/\kappa_{Xo}$ to form a distinct "local $\beta_l$." 
+
+Instead, the local instantaneous velocity components ($\beta_o, \beta_T, \beta_R$) are defined directly from the local potential depth $\kappa_o$ and the global invariant $\beta$ via the orthogonal decomposition:
+
+$$\beta_o^2 = \kappa_o^2 - \beta^2$$
+
+Thus, while the \textit{chronometric frequency readings} (energies and frequencies) observed by a telescope are shifted by the intermediate potential gradient $\kappa_{Xo}$ via the [Energy-Symmetry Law](https://willrg.com/documents/WILL_RG_I.pdf#sec:energy-symmetry), the fundamental kinematic amplitude $\beta$ remains the invariant baseline of the relational orbit.
+
+To inspect how the global period $T$, the instantaneous local times $t_o$, and the phase-resolved projections interact without coordinate artifacts, you can review the algebraic identities implemented in the [ROM_FULL_TEST.ipynb Colab Notebook](https://colab.research.google.com/github/AntonRize/WILL/blob/main/Colab_Notebooks/ROM_FULL_TEST.ipynb).
