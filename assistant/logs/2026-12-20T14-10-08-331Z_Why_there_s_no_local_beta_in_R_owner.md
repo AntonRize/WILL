@@ -41,3 +41,19 @@ To verify this algebraic self-consistency across all 66 multi-form identities an
 ***
 
 *Friendly reminder: The formal mathematical proof and exact definitions can be found by following the links above. Are these links accessible on your side?*
+
+**User:** No thats not what I meant. Yes I can see the phase O dependant parameters. My question is about the readings of beta_o made from radius r (local frame) and made by distant observer at the telescope. Are this two readings equal or not?
+
+**Assistant (Powered by Gemini 2.5 Flash):** To answer your question directly: **No, the reading of $\beta_o$ made in the local frame at radius $r$ and the reading made by a distant observer at the telescope are not equal.** 
+
+They cannot be equal because $\beta_o$ is a relational kinematic amplitude projection on the $S^1$ carrier, and spectroscopic or chronometric readings depend on the relative phase discrepancy between the observer's frame and the source's frame, as established in the [Spectroscopic Phase Shift theorem](https://willrg.com/documents/WILL_RG_I.pdf#sec:spectroscopic_shift).
+
+To understand why they differ, we must examine how the local frame and the distant telescope sample the relational ledger:
+
+1. **The Local Frame Reading ($r$):** An observer co-moving or situated locally at radius $r$ measures the instantaneous transverse and radial kinematic projections ($\beta_T$ and $\beta_R$) relative to their immediate local inertial or relational standard. Their measurement is scaled by their local proper time clock, which runs at the local phase rate $\kappa_{Xo} \beta_{Yo}$.
+
+2. **The Distant Telescope Reading:** A distant observer (at $\kappa \to 0$) receives photons that have climbed out of the potential well and propagated across space. By the [Operational Measurability Theorem](https://willrg.com/documents/WILL_RG_I.pdf#thm:operational), the telescope does not record the raw local $\beta_o$ in isolation; instead, it records a combined spectroscopic shift ($Z_{sys}$) that convolves both the gravitational phase shift ($\kappa_{Xo}$) and the kinematic phase shift ($\beta_{Yo}$), such that the total accumulated phase factor reaching the observer is the product $\tau_o = \kappa_{Xo} \beta_{Yo}$ (as detailed in the [Local Phase Variables section of R.O.M](https://willrg.com/documents/WILL_RG_R.O.M..pdf#sec:rom)).
+
+Therefore, the raw local $\beta_o$ and the Doppler-shifted frequency reading at the distant telescope differ because the photon's frequency is modulated by the intermediate potential gradient ($\kappa_{Xo}$) as it travels from radius $r$ to the telescope. 
+
+To verify how local phase variables and telescope-frame observables (including the raw line-of-sight Doppler shifts $Z_{raw}$) are explicitly computed and distinguished in the algebra, you can inspect the open-source implementation in the [ROM_FULL_TEST.ipynb Colab Notebook](https://colab.research.google.com/github/AntonRize/WILL/blob/main/Colab_Notebooks/ROM_FULL_TEST.ipynb).
