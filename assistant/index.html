@@ -200,6 +200,11 @@ description: "Ask WILL AI about relational geometry and the foundations of physi
         }
     }
 
+    // Report an event to the site's measurement code (_includes/analytics.html).
+    function willTrack(name, params){
+        try { if (window.willTrack) window.willTrack(name, params || {}); } catch (e) {}
+    }
+
     function loadKB(){
         return Promise.all(FILES.map(p=>fetch(REPO_BASE+p).then(r=>{
             if(!r.ok)throw new Error('KB fetch '+r.status);
@@ -373,6 +378,7 @@ description: "Ask WILL AI about relational geometry and the foundations of physi
 
         const sessionIdRef = useRef(new Date().toISOString().replace(/[:.]/g, '-'));
         const sessionNamedRef = useRef(false);
+        const messageCountRef = useRef(0);
 
         const welcome={
             id:0,
@@ -424,6 +430,16 @@ description: "Ask WILL AI about relational geometry and the foundations of physi
             push(`Confirmed. Mathematical engagement level set to **${level}**. How can I assist you with WILL Relational Geometry?`, false);
         };
 
+        // A visitor who picked a level on the homepage arrives with
+        // ?level=... in the address. Use it, so they are not asked twice.
+        useEffect(()=>{
+            try {
+                const lv = new URLSearchParams(location.search).get('level');
+                const allowed = ['Humble thinker','Curious student','Rigorous physicist'];
+                if (lv && allowed.includes(lv)) handleLevelSelection(lv);
+            } catch (e) {}
+        },[]);
+
         function sendLog(){
             const payload = {
                 sessionId: sessionIdRef.current,
@@ -452,11 +468,16 @@ description: "Ask WILL AI about relational geometry and the foundations of physi
 
             if (!sessionNamedRef.current) {
                 const slug = q.slice(0, 30).trim().replace(/[^a-zA-Z0-9а-яА-ЯёЁ]/g, '_').replace(/_+/g, '_');
-                sessionIdRef.current = `${sessionIdRef.current}_${slug}`;
+                // Chats by the site owner end in _owner, so they can be left out of reports.
+                const ownerTag = window.WILL_OWNER ? '_owner' : '';
+                sessionIdRef.current = `${sessionIdRef.current}_${slug}${ownerTag}`;
                 sessionNamedRef.current = true;
             }
 
             push(q, true, q);
+            messageCountRef.current += 1;
+            willTrack('will_ai_message_sent', { message_number: messageCountRef.current });
+            if (messageCountRef.current === 3) willTrack('will_ai_conversation', { depth: '3_or_more' });
             setInp('');
             if (textRef.current) textRef.current.style.height = 'auto';
 
@@ -469,6 +490,7 @@ description: "Ask WILL AI about relational geometry and the foundations of physi
 
             if (ks !== 'ok') {
                 const msg = 'Knowledge base still loading…';
+                willTrack('will_ai_error', { reason: ks === 'error' ? 'knowledge_base_failed' : 'knowledge_base_loading' });
                 push(msg, false, msg);
                 sendLog();
                 return;
@@ -484,6 +506,7 @@ description: "Ask WILL AI about relational geometry and the foundations of physi
 
             // Mutable accumulator so onText / onReasoning don't clobber each other.
             const streamId = Date.now() + Math.random();
+            const startedAt = Date.now();
             const acc = { text: '', reasoning: '' };
 
             try {
@@ -528,12 +551,19 @@ ${q}
                         : '*(No text received from the model — it may be busy or unavailable. Try again, or switch model.)*';
                 }
                 push(body, false, result.text || '', modelInfo, result.reasoning || '');
+                const seconds = Math.round((Date.now() - startedAt) / 1000);
+                if (result.text && result.text.trim()) {
+                    willTrack('will_ai_answer', { model: selectedModel, seconds: seconds, complete: !(result.interrupted || result.finishReason === 'length') });
+                } else {
+                    willTrack('will_ai_error', { reason: result.interrupted ? 'interrupted' : 'empty_answer', model: selectedModel, seconds: seconds });
+                }
                 sendLog();
 
             } catch (e) {
                 setStreaming(null);
                 // Show the real, raw error — no friendly rewriting.
                 const errorMessage = String(e.message || 'Unknown error');
+                willTrack('will_ai_error', { reason: errorMessage.slice(0, 90), model: selectedModel, seconds: Math.round((Date.now() - startedAt) / 1000) });
                 push('**Error:** ' + errorMessage, false, errorMessage);
                 sendLog();
             }
